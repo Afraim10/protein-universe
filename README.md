@@ -27,13 +27,13 @@ The visual inspiration is [Kurzgesagt — In a Nutshell](https://kurzgesagt.org/
 
 The skill is at `.agents/skills/artifact-template-protein-universe-posters/`. It includes instructions, visual references from this generated series, a design specification, and review guidance. It does not include an image model, API credentials, or free access to a generation service.
 
-`posters/` contains selected PNGs and accompanying prompt/source records. `catalog.json` is a portable index for a future gallery website. The first four entries are the launch selection; the remaining posters form the wider collection.
+`posters/` contains selected PNGs and accompanying prompt/source records. `catalog.json` is the index the gallery is built from. The first four entries are the launch selection; the remaining eleven form the wider collection of 15.
 
 ## Scientific status
 
 These are AI-assisted schematic illustrations, not coordinate-based molecular renders, experimentally validated figures, or calculated property maps. Generation-time checks caught and corrected some errors; they do not establish independent scientific validation. Consult each poster's notes before using it to teach. Corrections are welcome.
 
-On 2026-10-28, all 11 downloads and matching skill references were replaced with the author-selected enhanced PNGs. Download paths remain stable. `catalog.json` records dimensions, byte sizes and SHA-256 checksums. These are raster enhancements, not vector masters or independently validated scientific figures. See each poster’s notes for version history and known issues.
+On 2026-10-28, the 11 downloads published at that time and their matching skill references were replaced with the author-selected enhanced PNGs. Download paths remain stable. `catalog.json` records dimensions, byte sizes and SHA-256 checksums. These are raster enhancements, not vector masters or independently validated scientific figures. See each poster’s notes for version history and known issues.
 
 ## Reuse
 
